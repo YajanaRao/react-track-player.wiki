@@ -4,4 +4,5 @@ Welcome to the react-native-music wiki!
 
 ## Resources
 
-https://developer.android.com/guide/topics/media-apps/audio-app/building-a-mediabrowserservice.html#mediastyle-notifications
+* https://developer.android.com/guide/topics/media-apps/audio-app/building-a-mediabrowserservice.html#mediastyle-notifications
+* https://code.tutsplus.com/tutorials/background-audio-in-android-with-mediasessioncompat--cms-27030
