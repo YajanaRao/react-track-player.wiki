@@ -1,5 +1,23 @@
 Welcome to the react-native-music wiki!
 
+Step 1.
+
+### set up
+add event listener
+
+### load
+load music
+
+### play
+play music
+
+### pause
+pause music
+
+## destroy
+remote event listener
+
+
 ![](https://developer.android.com/guide/topics/media-apps/images/audio-activity-and-service.png)
 
 ## Resources
