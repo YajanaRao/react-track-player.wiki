@@ -25,3 +25,4 @@ remote event listener
 * https://developer.android.com/guide/topics/media-apps/audio-app/building-a-mediabrowserservice.html#mediastyle-notifications
 * https://code.tutsplus.com/tutorials/background-audio-in-android-with-mediasessioncompat--cms-27030
 * https://developer.android.com/guide/topics/media-apps/audio-app/mediasession-callbacks
+* https://stackoverflow.com/questions/50521959/onskiptonext-and-onskiptoprevious-of-mediasessioncompat-callback-does-not-ge
