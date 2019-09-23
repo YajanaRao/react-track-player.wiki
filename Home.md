@@ -17,6 +17,7 @@ pause music
 ## destroy
 remote event listener
 
+![State daigram](https://developer.android.com/images/mediaplayer_state_diagram.gif)
 
 ![](https://developer.android.com/guide/topics/media-apps/images/audio-activity-and-service.png)
 
