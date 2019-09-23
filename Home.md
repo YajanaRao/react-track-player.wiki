@@ -7,9 +7,12 @@ add event listener
 
 ### load
 load music
+* set data source
+* prepare
 
 ### play
 play music
+* start
 
 ### pause
 pause music
